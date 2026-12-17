@@ -1,9 +1,7 @@
 [project]
 name = "orbit-bloom"
 version = "0.1.0"
-description = "Add your description here"
+description = "Grow a garden in a field of drifting crystals"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = [
-    "pygame==2.6.1",
-]
+dependencies = ["pygame==2.6.1"]
